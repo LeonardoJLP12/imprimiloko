@@ -32,7 +32,7 @@ body {
   line-height: 1.6;
   position: relative;
   overflow-x: hidden;
-  padding-bottom: 0; /* <-- Cambia el 90px por 0 */
+  padding-bottom: 0;
 }
 
 .container {
@@ -155,11 +155,11 @@ body {
 .logo-img {
   width: 44px;
   height: 44px;
-  border-radius: 50%; /* Lo hace completamente circular */
-  background-color: var(--white); /* Fondo blanco dentro del círculo */
-  padding: 4px; /* Espacio para que las letras del logo no toquen el borde */
-  object-fit: contain; /* Evita que las letras de los lados se recorten */
-  box-shadow: 0 2px 8px rgba(30, 24, 21, 0.08); /* Sombra sutil para que resalte */
+  border-radius: 50%;
+  background-color: var(--white);
+  padding: 4px;
+  object-fit: contain;
+  box-shadow: 0 2px 8px rgba(30, 24, 21, 0.08);
   border: 1px solid var(--border-light);
   display: block;
 }
@@ -360,13 +360,12 @@ body {
   border: 1px solid var(--border-light);
 }
 
-/* Animación de flotación suave */
 @keyframes flotarSuave {
   0%, 100% {
     transform: translateY(0px);
   }
   50% {
-    transform: translateY(-10px); /* Sube 10 píxeles (puedes bajarlo a -6px si lo quieres aún más sutil) */
+    transform: translateY(-10px);
   }
 }
 
@@ -375,7 +374,6 @@ body {
   height: auto;
   border-radius: 16px;
   display: block;
-  /* Aplica la animación: 3.5 segundos, suave e infinita */
   animation: flotarSuave 3.5s ease-in-out infinite;
 }
 
@@ -642,10 +640,8 @@ body {
     min-width: 0;
   }
 
-  @media (max-width: 600px) {
   .sticky-info > div > span {
     display: none !important;
-  }
   }
 
   .sticky-info strong {
@@ -844,7 +840,6 @@ body {
   color: var(--text-muted);
 }
 
-/* Solo el título principal del panel va en bloque */
 .payment-details-panel > strong {
   display: block;
   color: var(--text-dark);
@@ -852,7 +847,6 @@ body {
   font-size: 0.86rem;
 }
 
-/* Los montos dentro de un párrafo se quedan en línea */
 .payment-details-panel p strong {
   display: inline;
   color: var(--text-dark);
@@ -889,6 +883,7 @@ body {
   font-weight: 600;
 }
 
+
 /* RESPONSIVE */
 @media (max-width: 768px) {
   html, body {
@@ -896,6 +891,50 @@ body {
     max-width: 100%;
     overflow-x: hidden;
     touch-action: pan-y;
+  }
+
+  header, section, footer {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .navbar {
+    width: 100%;
+    max-width: 100%;
+    left: 0;
+    right: 0;
+  }
+
+  .nav-container {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 14px;
+    padding-right: 14px;
+    gap: 8px;
+  }
+
+  .navbar .logo span {
+    font-size: 1rem;
+  }
+
+  .navbar .open-modal-btn {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .sticky-bottom-bar {
+    width: 100%;
+    max-width: 100%;
+    left: 0;
+    right: 0;
+  }
+
+  .blob-center-mint {
+    left: auto;
+    right: -60px;
   }
 }
 
@@ -954,8 +993,8 @@ body {
 
 .yape-qr-img {
   width: 100%;
-  max-width: 190px; /* Controla el tamaño para que no se desborde ni ocupe toda la pantalla */
-  height: auto;     /* Mantiene la proporción original de la captura de Yape */
+  max-width: 190px;
+  height: auto;
   border-radius: 14px;
   border: 2px solid #742284;
   background-color: var(--white);
