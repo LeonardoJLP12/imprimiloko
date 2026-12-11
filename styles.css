@@ -890,6 +890,15 @@ body {
 }
 
 /* RESPONSIVE */
+@media (max-width: 768px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    touch-action: pan-y;
+  }
+}
+
 @media (max-width: 968px) {
   .hero-grid {
     grid-template-columns: 1fr;
